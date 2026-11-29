@@ -28,7 +28,7 @@
     "sameAs": ["https://scholar.google.com/citations?user=GqEOE6wAAAAJ"]
   }
   </script>
-  <link rel="stylesheet" href="style.css?v=202611291612">
+  <link rel="stylesheet" href="style.css?v=202611291624">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -250,19 +250,28 @@
       </section>
 
       <section class="profile-section" id="photography" aria-labelledby="photography-title">
-        <h2 id="photography-title">Photography</h2>
+        <div class="section-heading">
+          <h2 id="photography-title">Photography</h2>
+          <a href="photography.html">More photos <span aria-hidden="true">→</span></a>
+        </div>
         <div class="photo-row">
           <figure class="photo-item" style="--ratio: 1.853">
-            <a class="photo" href="assets/photos/bridge-full.webp">
+            <a class="photo" href="assets/photos/bridge-full.webp" data-caption="Fenghuang Ancient Town, Hunan">
               <img src="assets/photos/bridge.webp" width="900" height="486" alt="An arched stone bridge crossing in front of wooden stilt houses and an old city gate tower, with a man walking along the railing" loading="lazy" decoding="async">
             </a>
             <figcaption>Fenghuang Ancient Town, Hunan</figcaption>
           </figure>
           <figure class="photo-item" style="--ratio: 1.5">
-            <a class="photo" href="assets/photos/night-alley-full.webp">
+            <a class="photo" href="assets/photos/night-alley-full.webp" data-caption="Suzhou, Jiangsu">
               <img src="assets/photos/night-alley.webp" width="900" height="600" alt="A lantern-lit canal-side lane at night, with two people walking past old wooden doors and their reflections in the water" loading="lazy" decoding="async">
             </a>
             <figcaption>Suzhou, Jiangsu</figcaption>
+          </figure>
+          <figure class="photo-item" style="--ratio: 1.452">
+            <a class="photo" href="assets/photos/bund-facades-full.webp" data-caption="The Bund, Shanghai">
+              <img src="assets/photos/bund-facades.webp" width="900" height="620" alt="Golden-lit historic facades on the Bund at night, with pedestrians and buses on the street below" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The Bund, Shanghai</figcaption>
           </figure>
         </div>
       </section>
@@ -273,24 +282,7 @@
     <span>© 2026 Yilin Wang · Last updated Nov 2026</span>
     <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
-  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
-    <img alt="">
-    <button type="button" class="lightbox-close" aria-label="Close">×</button>
-  </dialog>
-  <script>
-    (() => {
-      const box = document.getElementById('lightbox');
-      const img = box.querySelector('img');
-      document.querySelectorAll('.photo').forEach(a => a.addEventListener('click', e => {
-        if (!box.showModal) return;
-        e.preventDefault();
-        img.src = a.href;
-        img.alt = a.querySelector('img').alt;
-        box.showModal();
-      }));
-      box.addEventListener('click', () => box.close());
-    })();
-  </script>
+  <script src="lightbox.js?v=202611291624" defer></script>
   <script>
     (() => {
       const links = [...document.querySelectorAll('nav a[href^="#"]')];
