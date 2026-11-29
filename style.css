@@ -526,6 +526,7 @@ h2 { border-bottom: 1px solid var(--line); }
 
 /* Photography on the homepage */
 .section-intro { margin: -0.2rem 0 0.9rem; color: var(--muted); }
+#photography .photo-row + .photo-row { margin-top: 0.75rem; }
 .section-intro strong { color: var(--ink); }
 
 /* Footer */
